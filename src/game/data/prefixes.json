@@ -1,0 +1,47 @@
+[
+    {
+        "affix_id": "mighty",
+        "name": "Mighty",
+        "stat_modifiers": {
+            "strength": 5
+        }
+    },
+    {
+        "affix_id": "strong",
+        "name": "Strong",
+        "stat_modifiers": {
+            "strength": 3
+        }
+    },
+    {
+        "affix_id": "hardy",
+        "name": "Hardy",
+        "stat_modifiers": {
+            "constitution": 4
+        }
+    },
+    {
+        "affix_id": "tough",
+        "name": "Tough",
+        "stat_modifiers": {
+            "constitution": 2,
+            "max_hp": 20
+        }
+    },
+    {
+        "affix_id": "nimble",
+        "name": "Nimble",
+        "stat_modifiers": {
+            "dexterity": 4
+        }
+    },
+    {
+        "affix_id": "wise",
+        "name": "Wise",
+        "stat_modifiers": {
+            "intelligence": 5
+        }
+    }
+]
+
+

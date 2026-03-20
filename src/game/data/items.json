@@ -1,0 +1,128 @@
+[
+    {
+        "item_id": "sword_basic",
+        "name": "Sword",
+        "item_type": "weapon",
+        "base_value": 50,
+        "description": "A basic sword (+1 damage)"
+    },
+    {
+        "item_id": "axe_basic",
+        "name": "Axe",
+        "item_type": "weapon",
+        "base_value": 45,
+        "description": "A basic axe (+2 damage)"
+    },
+    {
+        "item_id": "dagger_basic",
+        "name": "Dagger",
+        "item_type": "weapon",
+        "base_value": 30,
+        "description": "A small dagger (+1 damage)"
+    },
+    {
+        "item_id": "bow_basic",
+        "name": "Bow",
+        "item_type": "weapon",
+        "base_value": 40,
+        "description": "A basic bow (ranged +1 damage)"
+    },
+    {
+        "item_id": "staff_basic",
+        "name": "Staff",
+        "item_type": "weapon",
+        "base_value": 35,
+        "description": "A basic staff (+1 damage)"
+    },
+    {
+        "item_id": "cloth_armor",
+        "name": "Cloth Armor",
+        "item_type": "armor",
+        "base_value": 20,
+        "description": "Basic cloth armor"
+    },
+    {
+        "item_id": "leather_armor",
+        "name": "Leather Armor",
+        "item_type": "armor",
+        "base_value": 40,
+        "description": "Basic leather armor"
+    },
+    {
+        "item_id": "chainmail",
+        "name": "Chainmail",
+        "item_type": "armor",
+        "base_value": 60,
+        "description": "Chainmail armor"
+    },
+    {
+        "item_id": "plate_armor",
+        "name": "Plate Armor",
+        "item_type": "armor",
+        "base_value": 80,
+        "description": "Heavy plate armor"
+    },
+    {
+        "item_id": "ring_basic",
+        "name": "Ring",
+        "item_type": "ring",
+        "base_value": 25,
+        "description": "A simple ring"
+    },
+    {
+        "item_id": "minor_health_potion",
+        "name": "Minor Health Potion",
+        "item_type": "potion",
+        "base_value": 5,
+        "description": "Restores 10% HP"
+    },
+    {
+        "item_id": "health_potion",
+        "name": "Health Potion",
+        "item_type": "potion",
+        "base_value": 15,
+        "description": "Restores 50% HP"
+    },
+    {
+        "item_id": "superior_health_potion",
+        "name": "Superior Health Potion",
+        "item_type": "potion",
+        "base_value": 30,
+        "description": "Restores 75% HP"
+    },
+    {
+        "item_id": "complete_heal_potion",
+        "name": "Complete Heal Potion",
+        "item_type": "potion",
+        "base_value": 50,
+        "description": "Restores 100% HP"
+    },
+    {
+        "item_id": "minor_mana_potion",
+        "name": "Minor Mana Potion",
+        "item_type": "potion",
+        "base_value": 5,
+        "description": "Restores 25% Mana"
+    },
+    {
+        "item_id": "mana_potion",
+        "name": "Mana Potion",
+        "item_type": "potion",
+        "base_value": 15,
+        "description": "Restores 50% Mana"
+    },
+    {
+        "item_id": "superior_mana_potion",
+        "name": "Superior Mana Potion",
+        "item_type": "potion",
+        "base_value": 30,
+        "description": "Restores 75% Mana"
+    },
+    {
+        "item_id": "complete_mana_potion",
+        "name": "Complete Mana Potion",
+        "item_type": "potion",
+        "base_value": 50,
+        "description": "Restores 100% Mana"
+    }
+]

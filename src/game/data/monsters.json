@@ -1,0 +1,47 @@
+[
+    {
+        "name": "Goblin",
+        "hp": 18,
+        "damage": 4,
+        "xp": 10,
+        "level": 1,
+        "color": [255, 0, 0],
+        "description": "A small, weak goblin"
+    },
+    {
+        "name": "Orc",
+        "hp": 35,
+        "damage": 7,
+        "xp": 25,
+        "level": 2,
+        "color": [200, 50, 50],
+        "description": "A larger, stronger orc warrior"
+    },
+    {
+        "name": "Troll",
+        "hp": 64,
+        "damage": 12,
+        "xp": 50,
+        "level": 3,
+        "color": [150, 100, 50],
+        "description": "A massive troll with high HP"
+    },
+    {
+        "name": "Skeleton",
+        "hp": 22,
+        "damage": 5,
+        "xp": 15,
+        "level": 1,
+        "color": [200, 200, 200],
+        "description": "An undead skeleton warrior"
+    },
+    {
+        "name": "Spider",
+        "hp": 13,
+        "damage": 3,
+        "xp": 8,
+        "level": 1,
+        "color": [100, 50, 100],
+        "description": "A venomous giant spider"
+    }
+]

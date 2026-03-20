@@ -1,0 +1,28 @@
+[
+    {
+        "tile_id": "wall",
+        "name": "Wall",
+        "walkable": false,
+        "description": "A solid stone wall"
+    },
+    {
+        "tile_id": "floor",
+        "name": "Floor",
+        "walkable": true,
+        "description": "A stone floor"
+    },
+    {
+        "tile_id": "door",
+        "name": "Door",
+        "walkable": true,
+        "description": "A wooden door"
+    },
+    {
+        "tile_id": "stairs",
+        "name": "Stairs",
+        "walkable": true,
+        "description": "Stairs leading to another level"
+    }
+]
+
+

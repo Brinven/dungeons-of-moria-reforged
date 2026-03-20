@@ -1,0 +1,49 @@
+[
+    {
+        "affix_id": "whale",
+        "name": "of the Whale",
+        "stat_modifiers": {
+            "max_hp": 30,
+            "constitution": 3
+        }
+    },
+    {
+        "affix_id": "bear",
+        "name": "of the Bear",
+        "stat_modifiers": {
+            "strength": 4,
+            "constitution": 2
+        }
+    },
+    {
+        "affix_id": "eagle",
+        "name": "of the Eagle",
+        "stat_modifiers": {
+            "dexterity": 5
+        }
+    },
+    {
+        "affix_id": "fox",
+        "name": "of the Fox",
+        "stat_modifiers": {
+            "dexterity": 3,
+            "intelligence": 2
+        }
+    },
+    {
+        "affix_id": "giant",
+        "name": "of the Giant",
+        "stat_modifiers": {
+            "strength": 6
+        }
+    },
+    {
+        "affix_id": "sage",
+        "name": "of the Sage",
+        "stat_modifiers": {
+            "intelligence": 4
+        }
+    }
+]
+
+
